@@ -1,7 +1,7 @@
 {
   "dependencies": {
-    "postcss": "^8.4.33",
     "autoprefixer": "^6.3.6",
+    "postcss": "^8.4.38",
     "postcss-cli": "^9.1.0"
   }
 }
