@@ -5,6 +5,7 @@ npm-debug.log
 yarn-error.log
 
 .hugo_build.lock
+.history 
 
 # Bundle artifact
 *.jsbundle
